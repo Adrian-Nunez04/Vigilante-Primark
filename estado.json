@@ -1,4 +1,4 @@
 {
-  "_error_fichas": true,
-  "_error_api": false
+  "_error_fichas": false,
+  "_error_api": true
 }

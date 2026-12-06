@@ -1,1 +1,7 @@
-https://www.primark.com/es-es/p/pantalones-de-chandal-rectos-con-mucho-algodon-gris-991179159706 | M, L
+# nombre | sku   (chándal gris)
+Chándal gris XS | 212088089
+Chándal gris S | 212088092
+Chándal gris M | 212088091
+Chándal gris L | 212088093
+Chándal gris XL | 212088088
+Chándal gris XXL | 212088090
